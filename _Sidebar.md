@@ -1,5 +1,5 @@
 ## Concept
-* [Ideas & Concept]
+* [Ideas & Concept] (https://github.com/daniquemois/tech-track-22-23/wiki/ideas-&-Concept)
 * [Job Stories]
 * [Requirements]
 * [Interface]
