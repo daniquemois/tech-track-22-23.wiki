@@ -31,9 +31,17 @@ Innovation - do new things
   </tr>
 </table>
 
+Example overall roadmap
+sales team goes to work -> data discovery
+project setup and roadmap -> avengers assemble
+project start -> iterative sprints
+
 Meestal geschreven met Python en SQL, minder vaak Bash, Terraform & Javascript.
 
-Extract Load Transform -> 
+Extract Load Transform -> retrieve data from source
+load in a data lake or data warehouse
+transform it in something ...
+
 Integration tooling -> Adverity, Fivetran
 Custom code -> Apache airflow, Beam, Docker, Google cloud functie (houd het simpel en klein)
 
