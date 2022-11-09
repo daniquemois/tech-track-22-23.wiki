@@ -6,7 +6,7 @@
 
 ## Hoorcolleges
 * [Hoorcollege Cas](https://github.com/daniquemois/tech-track-22-23/wiki/Hoorcollege-Cas-Obdam)
-* [Hoorcollege Wiener?](https://github.com/daniquemois/tech-track-22-23/wiki/Hoorcollege-Wiener%3F-Idk-ik-verstond-het-niet)
+* [Hoorcollege Wimer](https://github.com/daniquemois/tech-track-22-23/wiki/Hoorcollege-Wimer-Hazenberg)
 
 ## Meta 
 * [Progress]
