@@ -1,5 +1,5 @@
 # Clarify
-Clarify = verhelderen door middel van information design. 
+**Clarify** = _verhelderen door middel van information design._ 
 
 Het draait allemaal om design, consultancy en tech. Tijdens workshops word het duidelijk wat de klant wilt.
 
